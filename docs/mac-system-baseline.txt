@@ -1,0 +1,31 @@
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Pro
+      Model Identifier: Mac15,6
+      Model Number: MRX43LL/A
+      Chip: Apple M3 Pro
+      Total Number of Cores: 12 (6 performance and 6 efficiency)
+      Memory: 18 GB
+      System Firmware Version: 11881.121.1
+      OS Loader Version: 11881.121.1
+      Serial Number (system): MHF7DXL6XC
+      Hardware UUID: 0C05D10C-6087-5E30-A9E0-0513410D69B1
+      Provisioning UDID: 00006030-001A59591188001C
+      Activation Lock Status: Enabled
+
+Software:
+
+    System Software Overview:
+
+      System Version: macOS 15.5 (24F74)
+      Kernel Version: Darwin 24.5.0
+      Boot Volume: Macintosh HD
+      Boot Mode: Normal
+      Computer Name: El’s MacBook Pro
+      User Name: El Hoyabembe (elhoyabembe)
+      Secure Virtual Memory: Enabled
+      System Integrity Protection: Enabled
+      Time since boot: 15 days, 10 hours, 27 minutes
+

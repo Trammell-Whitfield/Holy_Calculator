@@ -1,0 +1,45 @@
+# Model files (too large for git)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+models/base/
+models/quantized/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Logs
+logs/
+*.log
+monitor_log.json
+detailed_inference_log.json
+quant_test_results.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.conf
+.env
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

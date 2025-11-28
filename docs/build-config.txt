@@ -1,0 +1,1 @@
+Built with CMake + Metal acceleration for Apple M3 Pro
