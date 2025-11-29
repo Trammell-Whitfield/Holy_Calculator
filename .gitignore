@@ -1,45 +1,61 @@
-# Model files (too large for git)
+# Virtual Environments
+CALC_env/
+calc_env/
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# Model files (large binary files)
+models/
 *.gguf
 *.bin
 *.safetensors
 *.pt
 *.pth
-models/base/
-models/quantized/
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
+# Build artifacts
+llama.cpp/build/
+llama.cpp/models/
+*.o
 *.so
-.Python
-venv/
-env/
-ENV/
+*.dylib
+*.dll
 
 # Logs
 logs/
 *.log
-monitor_log.json
-detailed_inference_log.json
-quant_test_results.json
 
-# IDE
+# IDE and Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
-# OS
+# macOS system files
 .DS_Store
-Thumbs.db
+.AppleDouble
+.LSOverride
 
-# Secrets
-*.conf
-.env
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Build artifacts
-build/
+# Distribution / packaging
 dist/
+build/
 *.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
