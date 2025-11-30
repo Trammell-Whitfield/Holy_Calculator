@@ -57,7 +57,7 @@ python -c "import sympy, numpy, psutil, requests; print('✅ All dependencies in
 python3 test_model.py
 
 # Check llama.cpp
-./llama.cpp/llama-cli --version
+./llama.cpp/build/bin/llama-cli --version
 
 # View project structure
 ls -la
