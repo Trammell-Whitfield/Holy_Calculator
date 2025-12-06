@@ -1,0 +1,132 @@
+# ============================================================================
+# Holy Calculator - Math Problem Test Cases
+# Phase 5: SymPy Integration Testing
+# ============================================================================
+
+# Basic Arithmetic
+basic_arithmetic:
+  - problem: "Calculate: 123 + 456"
+    expected_answer: "579"
+    category: "arithmetic"
+
+  - problem: "Calculate: 9876 - 5432"
+    expected_answer: "4444"
+    category: "arithmetic"
+
+  - problem: "Calculate: 25 * 17"
+    expected_answer: "425"
+    category: "arithmetic"
+
+  - problem: "Calculate: 144 / 12"
+    expected_answer: "12"
+    category: "arithmetic"
+
+# Basic Algebra - Linear Equations
+basic_algebra:
+  - problem: "Solve for x: 2x + 5 = 13"
+    expected_answer: "x = 4"
+    category: "algebra"
+
+  - problem: "Solve for x: 3x - 7 = 14"
+    expected_answer: "x = 7"
+    category: "algebra"
+
+  - problem: "Solve for y: 5y + 10 = 35"
+    expected_answer: "y = 5"
+    category: "algebra"
+
+  - problem: "Solve for a: 4a - 12 = 0"
+    expected_answer: "a = 3"
+    category: "algebra"
+
+# Quadratic Equations
+quadratic_equations:
+  - problem: "Solve: x^2 - 5x + 6 = 0"
+    expected_answer: "x = 2, x = 3"
+    category: "algebra"
+
+  - problem: "Solve: x^2 + 7x + 12 = 0"
+    expected_answer: "x = -3, x = -4"
+    category: "algebra"
+
+  - problem: "Solve: x^2 - 4 = 0"
+    expected_answer: "x = 2, x = -2"
+    category: "algebra"
+
+# Calculus - Derivatives
+calculus_derivatives:
+  - problem: "Find the derivative of f(x) = x^3 + 2x^2 - 5x + 1"
+    expected_answer: "f'(x) = 3x^2 + 4x - 5"
+    category: "calculus"
+
+  - problem: "Differentiate: f(x) = 4x^5"
+    expected_answer: "f'(x) = 20x^4"
+    category: "calculus"
+
+  - problem: "Find d/dx of: 2x^2 + 3x - 7"
+    expected_answer: "4x + 3"
+    category: "calculus"
+
+  - problem: "Differentiate: x^4 - 3x^3 + 2x"
+    expected_answer: "4x^3 - 9x^2 + 2"
+    category: "calculus"
+
+# Calculus - Integration
+calculus_integrals:
+  - problem: "Integrate: x^2 dx"
+    expected_answer: "x^3/3 + C"
+    category: "calculus"
+
+  - problem: "Find the integral of: 3x^2 dx"
+    expected_answer: "x^3 + C"
+    category: "calculus"
+
+  - problem: "Integrate: 2x dx"
+    expected_answer: "x^2 + C"
+    category: "calculus"
+
+  - problem: "Find integral of: x^3 + 2x dx"
+    expected_answer: "x^4/4 + x^2 + C"
+    category: "calculus"
+
+# Simplification and Expansion
+simplification:
+  - problem: "Expand: (x + 2)(x - 3)"
+    expected_answer: "x^2 - x - 6"
+    category: "algebra"
+
+  - problem: "Expand: (x + 5)^2"
+    expected_answer: "x^2 + 10x + 25"
+    category: "algebra"
+
+  - problem: "Factor: x^2 + 5x + 6"
+    expected_answer: "(x + 2)(x + 3)"
+    category: "algebra"
+
+  - problem: "Simplify: (x^2 + 2x) / x"
+    expected_answer: "x + 2"
+    category: "algebra"
+
+# Trigonometry
+trigonometry:
+  - problem: "Simplify: sin^2(x) + cos^2(x)"
+    expected_answer: "1"
+    category: "trigonometry"
+
+  - problem: "What is sin(0)?"
+    expected_answer: "0"
+    category: "trigonometry"
+
+  - problem: "What is cos(0)?"
+    expected_answer: "1"
+    category: "trigonometry"
+
+# Systems of Equations
+systems:
+  - problem: "Solve: x + y = 10 and x - y = 2"
+    expected_answer: "x = 6, y = 4"
+    category: "algebra"
+
+  - problem: "Solve: 2x + y = 7 and x - y = 2"
+    expected_answer: "x = 3, y = 1"
+    category: "algebra"
