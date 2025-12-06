@@ -1,0 +1,532 @@
+# ============================================================================
+# Wolfram Alpha Test Cases
+# Prioritized test suite for Layer 2 of Holy Calculator cascade
+# ============================================================================
+#
+# Priority Levels:
+#   1 = Core functionality - test every run (~20 cases)
+#   2 = Extended coverage - test periodically (~30 cases)
+#   3 = Edge cases - test once before final validation (~20-50 cases)
+#
+# ============================================================================
+
+# ============================================================================
+# PRIORITY 1: Core Functionality (20 cases)
+# ============================================================================
+
+priority_1_basic_arithmetic:
+  - problem: "What is 123 + 456?"
+    expected_answer: "579"
+    category: "arithmetic"
+    priority: 1
+    notes: "Basic addition"
+
+  - problem: "Calculate 25 * 17"
+    expected_answer: "425"
+    category: "arithmetic"
+    priority: 1
+    notes: "Basic multiplication"
+
+  - problem: "What is 1000 / 8?"
+    expected_answer: "125"
+    category: "arithmetic"
+    priority: 1
+    notes: "Basic division"
+
+priority_1_algebra:
+  - problem: "Solve x^2 - 5x + 6 = 0"
+    expected_answer: "x = 2, x = 3"
+    category: "algebra"
+    priority: 1
+    notes: "Quadratic equation"
+
+  - problem: "Solve 3x + 7 = 22"
+    expected_answer: "x = 5"
+    category: "algebra"
+    priority: 1
+    notes: "Linear equation"
+
+  - problem: "Solve x^2 - 9 = 0"
+    expected_answer: "x = -3, x = 3"
+    category: "algebra"
+    priority: 1
+    notes: "Simple quadratic"
+
+priority_1_calculus:
+  - problem: "What is the derivative of x^3?"
+    expected_answer: "3x^2"
+    category: "calculus_derivative"
+    priority: 1
+    notes: "Basic power rule"
+
+  - problem: "Integrate x^2 dx"
+    expected_answer: "x^3/3"
+    category: "calculus_integral"
+    priority: 1
+    notes: "Basic integration"
+
+  - problem: "Differentiate sin(x)"
+    expected_answer: "cos(x)"
+    category: "calculus_derivative"
+    priority: 1
+    notes: "Trig derivative"
+
+priority_1_unit_conversion:
+  - problem: "Convert 100 fahrenheit to celsius"
+    expected_answer: "37.78 °C"
+    category: "unit_conversion"
+    priority: 1
+    notes: "Temperature conversion"
+
+  - problem: "Convert 5 miles to kilometers"
+    expected_answer: "8.047 km"
+    category: "unit_conversion"
+    priority: 1
+    notes: "Distance conversion"
+
+  - problem: "Convert 1 hour to seconds"
+    expected_answer: "3600 seconds"
+    category: "unit_conversion"
+    priority: 1
+    notes: "Time conversion"
+
+priority_1_constants:
+  - problem: "What is the speed of light in m/s?"
+    expected_answer: "299792458 m/s"
+    category: "physics_constant"
+    priority: 1
+    notes: "Physical constant"
+
+  - problem: "What is the value of pi?"
+    expected_answer: "3.14159"
+    category: "math_constant"
+    priority: 1
+    notes: "Mathematical constant"
+
+  - problem: "What is Euler's number e?"
+    expected_answer: "2.71828"
+    category: "math_constant"
+    priority: 1
+    notes: "Mathematical constant"
+
+priority_1_trigonometry:
+  - problem: "What is sin(0)?"
+    expected_answer: "0"
+    category: "trigonometry"
+    priority: 1
+    notes: "Basic trig value"
+
+  - problem: "What is cos(0)?"
+    expected_answer: "1"
+    category: "trigonometry"
+    priority: 1
+    notes: "Basic trig value"
+
+  - problem: "What is tan(45 degrees)?"
+    expected_answer: "1"
+    category: "trigonometry"
+    priority: 1
+    notes: "Basic trig value"
+
+priority_1_word_problems:
+  - problem: "If I have 10 apples and give away 3, how many do I have left?"
+    expected_answer: "7"
+    category: "word_problem"
+    priority: 1
+    notes: "Simple word problem"
+
+  - problem: "What is 20% of 50?"
+    expected_answer: "10"
+    category: "percentage"
+    priority: 1
+    notes: "Basic percentage"
+
+# ============================================================================
+# PRIORITY 2: Extended Coverage (30 cases)
+# ============================================================================
+
+priority_2_advanced_algebra:
+  - problem: "Solve x^3 - 8 = 0"
+    expected_answer: "x = 2"
+    category: "algebra"
+    priority: 2
+    notes: "Cubic equation"
+
+  - problem: "Factor x^2 + 7x + 12"
+    expected_answer: "(x + 3)(x + 4)"
+    category: "algebra"
+    priority: 2
+    notes: "Factoring"
+
+  - problem: "Expand (x + 3)^2"
+    expected_answer: "x^2 + 6x + 9"
+    category: "algebra"
+    priority: 2
+    notes: "Binomial expansion"
+
+  - problem: "Simplify (x^2 - 4)/(x - 2)"
+    expected_answer: "x + 2"
+    category: "algebra"
+    priority: 2
+    notes: "Rational expression"
+
+priority_2_calculus:
+  - problem: "Integrate sin(x) dx"
+    expected_answer: "-cos(x)"
+    category: "calculus_integral"
+    priority: 2
+    notes: "Trig integration"
+
+  - problem: "What is the derivative of e^x?"
+    expected_answer: "e^x"
+    category: "calculus_derivative"
+    priority: 2
+    notes: "Exponential derivative"
+
+  - problem: "Differentiate ln(x)"
+    expected_answer: "1/x"
+    category: "calculus_derivative"
+    priority: 2
+    notes: "Logarithm derivative"
+
+  - problem: "Integrate 1/x dx"
+    expected_answer: "ln|x|"
+    category: "calculus_integral"
+    priority: 2
+    notes: "Logarithm integral"
+
+  - problem: "What is the integral of cos(x) from 0 to pi?"
+    expected_answer: "0"
+    category: "calculus_definite_integral"
+    priority: 2
+    notes: "Definite integral"
+
+priority_2_physics:
+  - problem: "What is the gravitational constant?"
+    expected_answer: "6.674×10^-11"
+    category: "physics_constant"
+    priority: 2
+    notes: "G constant"
+
+  - problem: "What is Planck's constant?"
+    expected_answer: "6.626×10^-34"
+    category: "physics_constant"
+    priority: 2
+    notes: "h constant"
+
+  - problem: "What is the mass of an electron?"
+    expected_answer: "9.109×10^-31 kg"
+    category: "physics_constant"
+    priority: 2
+    notes: "Particle mass"
+
+priority_2_chemistry:
+  - problem: "What is the molecular weight of water?"
+    expected_answer: "18.015 g/mol"
+    category: "chemistry"
+    priority: 2
+    notes: "H2O molecular weight"
+
+  - problem: "What is the atomic number of carbon?"
+    expected_answer: "6"
+    category: "chemistry"
+    priority: 2
+    notes: "Periodic table"
+
+  - problem: "What is Avogadro's number?"
+    expected_answer: "6.022×10^23"
+    category: "chemistry_constant"
+    priority: 2
+    notes: "Mole constant"
+
+priority_2_statistics:
+  - problem: "What is the standard deviation of [1, 2, 3, 4, 5]?"
+    expected_answer: "1.414"
+    category: "statistics"
+    priority: 2
+    notes: "Basic statistics"
+
+  - problem: "What is the mean of [10, 20, 30, 40, 50]?"
+    expected_answer: "30"
+    category: "statistics"
+    priority: 2
+    notes: "Average calculation"
+
+  - problem: "What is the median of [1, 3, 5, 7, 9]?"
+    expected_answer: "5"
+    category: "statistics"
+    priority: 2
+    notes: "Median calculation"
+
+priority_2_unit_conversion:
+  - problem: "Convert 1 light year to meters"
+    expected_answer: "9.461×10^15 m"
+    category: "unit_conversion"
+    priority: 2
+    notes: "Astronomical distance"
+
+  - problem: "Convert 100 mph to meters per second"
+    expected_answer: "44.7 m/s"
+    category: "unit_conversion"
+    priority: 2
+    notes: "Speed conversion"
+
+  - problem: "Convert 1 gallon to liters"
+    expected_answer: "3.785 L"
+    category: "unit_conversion"
+    priority: 2
+    notes: "Volume conversion"
+
+  - problem: "Convert 10 pounds to kilograms"
+    expected_answer: "4.536 kg"
+    category: "unit_conversion"
+    priority: 2
+    notes: "Mass conversion"
+
+priority_2_geometry:
+  - problem: "What is the area of a circle with radius 5?"
+    expected_answer: "78.54"
+    category: "geometry"
+    priority: 2
+    notes: "Circle area"
+
+  - problem: "What is the volume of a sphere with radius 3?"
+    expected_answer: "113.1"
+    category: "geometry"
+    priority: 2
+    notes: "Sphere volume"
+
+  - problem: "What is the perimeter of a square with side 7?"
+    expected_answer: "28"
+    category: "geometry"
+    priority: 2
+    notes: "Square perimeter"
+
+priority_2_word_problems:
+  - problem: "If a car travels 60 mph for 2.5 hours, how far does it go?"
+    expected_answer: "150 miles"
+    category: "word_problem"
+    priority: 2
+    notes: "Distance = rate × time"
+
+  - problem: "What is 15% of 200?"
+    expected_answer: "30"
+    category: "percentage"
+    priority: 2
+    notes: "Percentage calculation"
+
+  - problem: "If I invest $100 at 5% annual interest, how much after 1 year?"
+    expected_answer: "$105"
+    category: "word_problem"
+    priority: 2
+    notes: "Simple interest"
+
+priority_2_logarithms:
+  - problem: "What is log(100)?"
+    expected_answer: "2"
+    category: "logarithm"
+    priority: 2
+    notes: "Base 10 log"
+
+  - problem: "What is ln(e)?"
+    expected_answer: "1"
+    category: "logarithm"
+    priority: 2
+    notes: "Natural log"
+
+# ============================================================================
+# PRIORITY 3: Edge Cases and Advanced Topics (30 cases)
+# ============================================================================
+
+priority_3_complex_algebra:
+  - problem: "Solve x^4 - 16 = 0"
+    expected_answer: "x = -2, x = 2"
+    category: "algebra"
+    priority: 3
+    notes: "Fourth degree polynomial"
+
+  - problem: "Simplify sqrt(50)"
+    expected_answer: "5*sqrt(2)"
+    category: "algebra"
+    priority: 3
+    notes: "Radical simplification"
+
+  - problem: "What is i^2?"
+    expected_answer: "-1"
+    category: "complex_numbers"
+    priority: 3
+    notes: "Imaginary unit"
+
+  - problem: "Solve x^2 + 1 = 0"
+    expected_answer: "x = i, x = -i"
+    category: "complex_numbers"
+    priority: 3
+    notes: "Complex roots"
+
+priority_3_advanced_calculus:
+  - problem: "What is the second derivative of x^4?"
+    expected_answer: "12x^2"
+    category: "calculus_derivative"
+    priority: 3
+    notes: "Higher order derivative"
+
+  - problem: "Integrate x*e^x dx"
+    expected_answer: "x*e^x - e^x"
+    category: "calculus_integral"
+    priority: 3
+    notes: "Integration by parts"
+
+  - problem: "What is the limit of (1/x) as x approaches infinity?"
+    expected_answer: "0"
+    category: "calculus_limit"
+    priority: 3
+    notes: "Limit calculation"
+
+  - problem: "What is the derivative of tan(x)?"
+    expected_answer: "sec^2(x)"
+    category: "calculus_derivative"
+    priority: 3
+    notes: "Trig derivative"
+
+priority_3_matrix_operations:
+  - problem: "What is the determinant of [[1,2],[3,4]]?"
+    expected_answer: "-2"
+    category: "linear_algebra"
+    priority: 3
+    notes: "2x2 determinant"
+
+  - problem: "What is the trace of [[1,2],[3,4]]?"
+    expected_answer: "5"
+    category: "linear_algebra"
+    priority: 3
+    notes: "Matrix trace"
+
+priority_3_number_theory:
+  - problem: "What is the greatest common divisor of 48 and 18?"
+    expected_answer: "6"
+    category: "number_theory"
+    priority: 3
+    notes: "GCD calculation"
+
+  - problem: "What is the least common multiple of 12 and 18?"
+    expected_answer: "36"
+    category: "number_theory"
+    priority: 3
+    notes: "LCM calculation"
+
+  - problem: "Is 17 prime?"
+    expected_answer: "yes"
+    category: "number_theory"
+    priority: 3
+    notes: "Prime check"
+
+priority_3_sequences:
+  - problem: "What is the 10th Fibonacci number?"
+    expected_answer: "55"
+    category: "sequences"
+    priority: 3
+    notes: "Fibonacci sequence"
+
+  - problem: "What is the sum of 1 to 100?"
+    expected_answer: "5050"
+    category: "sequences"
+    priority: 3
+    notes: "Arithmetic series"
+
+priority_3_combinatorics:
+  - problem: "What is 5 factorial?"
+    expected_answer: "120"
+    category: "combinatorics"
+    priority: 3
+    notes: "Factorial"
+
+  - problem: "What is 10 choose 3?"
+    expected_answer: "120"
+    category: "combinatorics"
+    priority: 3
+    notes: "Binomial coefficient"
+
+priority_3_physics_advanced:
+  - problem: "What is the Boltzmann constant?"
+    expected_answer: "1.381×10^-23"
+    category: "physics_constant"
+    priority: 3
+    notes: "Statistical mechanics"
+
+  - problem: "What is the fine structure constant?"
+    expected_answer: "0.007297"
+    category: "physics_constant"
+    priority: 3
+    notes: "Fundamental constant"
+
+priority_3_chemistry_advanced:
+  - problem: "What is the molecular weight of caffeine?"
+    expected_answer: "194.19 g/mol"
+    category: "chemistry"
+    priority: 3
+    notes: "C8H10N4O2"
+
+  - problem: "What is the electron configuration of iron?"
+    expected_answer: "[Ar] 3d6 4s2"
+    category: "chemistry"
+    priority: 3
+    notes: "Electron configuration"
+
+priority_3_astronomy:
+  - problem: "What is the mass of the Sun?"
+    expected_answer: "1.989×10^30 kg"
+    category: "astronomy"
+    priority: 3
+    notes: "Solar mass"
+
+  - problem: "What is the distance from Earth to the Moon?"
+    expected_answer: "384400 km"
+    category: "astronomy"
+    priority: 3
+    notes: "Lunar distance"
+
+priority_3_conversions_exotic:
+  - problem: "Convert 1 parsec to meters"
+    expected_answer: "3.086×10^16 m"
+    category: "unit_conversion"
+    priority: 3
+    notes: "Astronomical unit"
+
+  - problem: "Convert 1 electronvolt to joules"
+    expected_answer: "1.602×10^-19 J"
+    category: "unit_conversion"
+    priority: 3
+    notes: "Energy conversion"
+
+priority_3_special_functions:
+  - problem: "What is the gamma function of 5?"
+    expected_answer: "24"
+    category: "special_functions"
+    priority: 3
+    notes: "Gamma(5) = 4!"
+
+  - problem: "What is the error function of 0?"
+    expected_answer: "0"
+    category: "special_functions"
+    priority: 3
+    notes: "erf(0)"
+
+priority_3_differential_equations:
+  - problem: "Solve y' = y"
+    expected_answer: "y = C*e^x"
+    category: "differential_equations"
+    priority: 3
+    notes: "Simple ODE"
+
+priority_3_boolean_logic:
+  - problem: "What is true AND false?"
+    expected_answer: "false"
+    category: "logic"
+    priority: 3
+    notes: "Boolean logic"
+
+  - problem: "What is true OR false?"
+    expected_answer: "true"
+    category: "logic"
+    priority: 3
+    notes: "Boolean logic"
