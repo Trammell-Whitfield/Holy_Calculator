@@ -51,9 +51,13 @@ def get_default_model() -> str:
     """Find the best available quantized model."""
     quantized_dir = Path(__file__).parent / 'models' / 'quantized'
 
-    # Prefer Q5_K_M over Q4_K_M for better quality
+    # Phase 7.5: Prefer Qwen2.5-Math (superior model), fallback to DeepSeek
+    # Q5_K_M preferred for quality on 16GB Raspberry Pi 5 (5.1GB model, ~7.6GB total RAM)
+    # Q4_K_M fallback for 8GB systems or speed priority (4.4GB model, ~6.9GB total RAM)
     preferred_models = [
-        'deepseek-math-7b-q5km.gguf',
+        'qwen2.5-math-7b-instruct-q5km.gguf',  # Phase 7.5: Best quality (16GB RAM)
+        'qwen2.5-math-7b-instruct-q4km.gguf',  # Phase 7.5: Faster (8GB+ RAM)
+        'deepseek-math-7b-q5km.gguf',          # Original model (fallback)
         'deepseek-math-7b-q4km.gguf',
     ]
 
@@ -63,7 +67,7 @@ def get_default_model() -> str:
             return str(model_path)
 
     # If no preferred models found, return the default path (will fail validation later)
-    return str(quantized_dir / 'deepseek-math-7b-q4km.gguf')
+    return str(quantized_dir / 'qwen2.5-math-7b-instruct-q5km.gguf')
 
 
 def main():
@@ -75,7 +79,7 @@ Examples:
   %(prog)s --query "What is the derivative of x^2 + 3x + 2?"
   %(prog)s --interactive
   %(prog)s --test --verbose
-  %(prog)s --query "Solve 2x + 5 = 13" --model models/quantized/deepseek-math-7b-q5km.gguf
+  %(prog)s --query "Solve 2x + 5 = 13" --model models/quantized/qwen2.5-math-7b-instruct-q5km.gguf
         """
     )
     parser.add_argument(
@@ -132,34 +136,180 @@ Examples:
         logger.error(str(e))
         sys.exit(2)
 
-    # TODO: Import cascade engine when Phase 7 is complete
-    # from cascade.calculator_engine import CalculatorEngine
+    # Import cascade engine
+    try:
+        from cascade.calculator_engine import CalculatorEngine
+    except ImportError as e:
+        logger.error(f"Failed to import CalculatorEngine: {e}")
+        logger.error("Make sure Phase 7 is complete and all dependencies are installed.")
+        sys.exit(3)
+
+    # Initialize calculator engine
+    try:
+        logger.debug("Initializing calculator engine...")
+        engine = CalculatorEngine(
+            enable_wolfram=args.enable_wolfram,
+            model_path=str(model_path)
+        )
+        logger.info("Calculator engine ready!")
+    except Exception as e:
+        logger.error(f"Failed to initialize calculator engine: {e}")
+        sys.exit(4)
 
     if args.test:
-        logger.warning("Test mode not yet implemented - complete Phase 10 first")
-        logger.info("Planned test suite will include:")
-        logger.info("  - SymPy layer tests")
-        logger.info("  - Wolfram Alpha integration tests")
-        logger.info("  - LLM inference tests")
-        logger.info("  - End-to-end cascade tests")
-        return 0  # Not an error, just not implemented yet
+        logger.info("Running test suite...")
+        _run_test_suite(engine, logger)
+        return 0
 
     if args.interactive:
-        logger.warning("Interactive mode not yet implemented - complete Phase 7 first")
-        logger.info("Planned interactive features:")
-        logger.info("  - REPL-style math query interface")
-        logger.info("  - History and context preservation")
-        logger.info("  - Multi-step problem solving")
+        logger.info("Starting interactive mode...")
+        _run_interactive_mode(engine, logger)
         return 0
 
     if args.query:
-        logger.warning("Query mode not yet implemented - complete Phase 7 first")
-        logger.info(f"Your query: {args.query}")
-        logger.info("Next steps:")
-        logger.info("  1. Implement cascade/calculator_engine.py")
-        logger.info("  2. Integrate SymPy, Wolfram, and LLM layers")
-        logger.info("  3. Add result formatting and error handling")
-        return 0
+        logger.info("Processing query...")
+        result = engine.solve(args.query)
+        _print_result(result, logger)
+
+        # Show statistics if verbose
+        if args.verbose:
+            engine.print_stats()
+
+        return 0 if result['success'] else 1
+
+
+def _print_result(result: dict, logger: logging.Logger):
+    """Print query result in a user-friendly format."""
+    print("\n" + "=" * 70)
+
+    if result['success']:
+        print("✓ SOLUTION FOUND")
+        print("=" * 70)
+        print(f"\n{result['result']}\n")
+        print(f"Source: Layer {_layer_to_num(result['source'])} ({result['source'].upper()})")
+        print(f"Response time: {result['response_time']:.2f}s")
+
+        if len(result['cascade_path']) > 1:
+            cascade = ' → '.join([_layer_to_num(l) for l in result['cascade_path']])
+            print(f"Cascade path: {cascade}")
+    else:
+        print("✗ NO SOLUTION FOUND")
+        print("=" * 70)
+        print(f"\nError: {result['error']}")
+        print(f"Attempted: {', '.join(result['cascade_path'])}")
+        print(f"Response time: {result['response_time']:.2f}s")
+
+        print("\nTroubleshooting:")
+        print("  - For Wolfram queries, ensure --enable-wolfram flag is set")
+        print("  - For complex queries, the LLM may need more context")
+        print("  - Try rephrasing your question")
+
+    print("=" * 70 + "\n")
+
+
+def _layer_to_num(layer: str) -> str:
+    """Convert layer name to number."""
+    mapping = {'sympy': 'L1', 'wolfram': 'L2', 'llm': 'L3'}
+    return mapping.get(layer, layer)
+
+
+def _run_test_suite(engine, logger):
+    """Run a quick test suite."""
+    test_queries = [
+        ("Solve for x: 2x + 5 = 13", "sympy"),
+        ("What is the derivative of x^2 + 3x?", "sympy"),
+        ("Simplify: (x+1)(x-1)", "sympy"),
+        ("What is 12345 + 67890?", "sympy"),
+        ("Explain why 2 + 2 = 4", "llm"),
+    ]
+
+    print("\n" + "=" * 70)
+    print("RUNNING TEST SUITE")
+    print("=" * 70)
+
+    passed = 0
+    failed = 0
+
+    for i, (query, expected_layer) in enumerate(test_queries, 1):
+        print(f"\nTest {i}/{len(test_queries)}: {query}")
+        print("-" * 70)
+
+        result = engine.solve(query)
+
+        if result['success']:
+            print(f"✓ PASS - Solved by {result['source']} in {result['response_time']:.2f}s")
+            passed += 1
+
+            if result['source'] != expected_layer:
+                print(f"  Note: Expected {expected_layer}, got {result['source']}")
+        else:
+            print(f"✗ FAIL - {result['error']}")
+            failed += 1
+
+    print("\n" + "=" * 70)
+    print(f"TEST RESULTS: {passed} passed, {failed} failed")
+    print("=" * 70 + "\n")
+
+    engine.print_stats()
+
+
+def _run_interactive_mode(engine, logger):
+    """Run interactive REPL mode."""
+    print("\n" + "=" * 70)
+    print("HOLY CALCULATOR - INTERACTIVE MODE")
+    print("=" * 70)
+    print("\nEnter mathematical queries. Type 'quit' or 'exit' to stop.")
+    print("Type 'help' for commands, 'stats' for statistics.\n")
+
+    while True:
+        try:
+            # Get user input
+            query = input("🧮 > ").strip()
+
+            if not query:
+                continue
+
+            # Handle commands
+            if query.lower() in ['quit', 'exit', 'q']:
+                print("\nGoodbye!")
+                break
+
+            if query.lower() == 'help':
+                print("\nCommands:")
+                print("  quit/exit - Exit interactive mode")
+                print("  stats     - Show statistics")
+                print("  help      - Show this message")
+                print("  clear     - Clear screen")
+                print("\nOr enter any mathematical query to solve.\n")
+                continue
+
+            if query.lower() == 'stats':
+                engine.print_stats()
+                continue
+
+            if query.lower() == 'clear':
+                import os
+                os.system('clear' if os.name != 'nt' else 'cls')
+                continue
+
+            # Process query
+            print()
+            result = engine.solve(query)
+
+            if result['success']:
+                print(f"✓ {result['result']}")
+                print(f"  [{result['source']}, {result['response_time']:.2f}s]")
+            else:
+                print(f"✗ {result['error']}")
+
+            print()
+
+        except KeyboardInterrupt:
+            print("\n\nInterrupted. Type 'quit' to exit.\n")
+            continue
+        except EOFError:
+            print("\n\nGoodbye!")
+            break
 
 
 if __name__ == '__main__':
