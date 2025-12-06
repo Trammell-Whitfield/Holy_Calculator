@@ -1,0 +1,130 @@
+# ============================================================================
+# Wolfram Alpha Test Cases - Part 2 (Hard High School Problems)
+# 25 challenging problems testing advanced mathematical reasoning
+# ============================================================================
+
+hard_highschool_25:
+  - problem: "Calculate 111111111 × 111111111"
+    expected_answer: "12345678987654321"
+    category: "large_multiplication"
+    priority: 3
+
+  - problem: "Simplify √(98) + √(50) - √(32) exactly"
+    expected_answer: "5√2"
+    category: "radicals"
+    priority: 3
+
+  - problem: "What is 2^20 exactly?"
+    expected_answer: "1048576"
+    category: "exponents"
+    priority: 3
+
+  - problem: "Solve x^4 - 10x^2 + 9 = 0"
+    expected_answer: "x = ±1, x = ±3"
+    category: "biquadratic"
+    priority: 3
+
+  - problem: "Simplify (√5 + √3)^2 - (√5 - √3)^2 exactly"
+    expected_answer: "8√15"
+    category: "radicals_algebra"
+    priority: 3
+
+  - problem: "What is sin(75°) + cos(15°) in exact form?"
+    expected_answer: "(√6 + √2)/2 + (√6 + √2)/2 = √6 + √2"
+    category: "trigonometry_exact"
+    priority: 3
+
+  - problem: "Solve |2x - 5| = 3x - 10 and check for extraneous solutions"
+    expected_answer: "x = 5 only (x = -5 is extraneous)"
+    category: "absolute_value"
+    priority: 3
+
+  - problem: "What is the exact value of cos(22.5°)?"
+    expected_answer: "√((1 + cos45°)/2) = √(2 + √2)/2"
+    category: "half_angle"
+    priority: 3
+
+  - problem: "Expand (x - 1)(x - 2)(x - 3)(x - 4)(x - 5)(x - 6) using pairing"
+    expected_answer: "(x^2 - 7x + 10)(x^2 - 7x + 12)(x^2 - 7x + 6) then let u = x^2 - 7x"
+    category: "polynomial_expansion"
+    priority: 3
+
+  - problem: "What is log₂(64) + log₃(27) + log₅(25)?"
+    expected_answer: "6 + 3 + 2 = 11"
+    category: "logarithms"
+    priority: 3
+
+  - problem: "Find all real solutions to √(x + 7) = 5 - x"
+    expected_answer: "x = -3 only (x = 4 is extraneous)"
+    category: "radical_equation"
+    priority: 3
+
+  - problem: "What is the 20th term of the arithmetic sequence -7, -2, 3, 8, ..."
+    expected_answer: "88"
+    category: "sequences"
+    priority: 3
+
+  - problem: "Solve the system: 2x + 3y = 8 and 4x - 5y = -23"
+    expected_answer: "x = -1, y = 10/3"
+    category: "linear_systems"
+    priority: 3
+
+  - problem: "Simplify tan(60°) + cot(30°) exactly"
+    expected_answer: "√3 + 1/√3 = 4/√3 = (4√3)/3"
+    category: "trig_identities"
+    priority: 3
+
+  - problem: "What is 999^2 + 998^2 + ... + 1^2 using the formula?"
+    expected_answer: "n(n+1)(2n+1)/6 with n=999 = 333167000"
+    category: "sum_of_squares"
+    priority: 3
+
+  - problem: "Find the exact value of sin(15°) - cos(75°)"
+    expected_answer: "(√6 - √2)/4 - (√6 - √2)/4 = 0"
+    category: "trig_cancellation"
+    priority: 3
+
+  - problem: "Solve 9^x - 6*3^x + 8 = 0"
+    expected_answer: "x = 1 (let u = 3^x → u^2 - 6u + 8 = 0)"
+    category: "exponential_equation"
+    priority: 3
+
+  - problem: "What is the perimeter of a regular 12-sided polygon inscribed in a circle of radius 5?"
+    expected_answer: "60*sin(15°) = 60*(√6 - √2)/4 ≈ 15.5278 per side → total ≈ 186.33, but exact: 30(√6 - √2)"
+    category: "geometry_trig"
+    priority: 3
+
+  - problem: "Simplify (x^2 - 4x + 4)/(x^2 - 4) completely"
+    expected_answer: "(x-2)/(x+2) for x ≠ 2"
+    category: "rational_simplification"
+    priority: 3
+
+  - problem: "What is the geometric series sum of 8 - 4 + 2 - 1 + ... up to 10 terms?"
+    expected_answer: "S₁₀ = 8*(1 - (1/2)^10)/(1 - 1/2) = 16*(1 - 1/1024) = 16 - 16/1024 = 16 - 1/64 = 1023/64"
+    category: "geometric_series"
+    priority: 3
+
+  - problem: "Find all solutions to sin(x) = cos(x) in [0, 2π)"
+    expected_answer: "x = π/4, 5π/4"
+    category: "trig_equation"
+    priority: 3
+
+  - problem: "What is 1 + 3 + 5 + ... + 199? (sum of first 100 odd numbers)"
+    expected_answer: "100^2 = 10000"
+    category: "pattern_recognition"
+    priority: 3
+
+  - problem: "Solve 2^x = 8^{x-1}"
+    expected_answer: "x = 3 (since 8 = 2^3 → 2^x = (2^3)^{x-1} = 2^{3x-3})"
+    category: "exponential_equation"
+    priority: 3
+
+  - problem: "What is the area of the triangle with sides 7, 8, 13?"
+    expected_answer: "14√3"
+    category: "heron_formula"
+    priority: 3
+    notes: "Use Heron's formula: s=14, area=√[14(14-13)(14-8)(14-7)]=√588=14√3"
+
+  - problem: "If log(x) = 2, log(y) = 3, and log(z) = 5 (same base), what is log(100xyz)?"
+    expected_answer: "log(100) + log(x) + log(y) + log(z) = 2 + 2 + 3 + 5 = 12"
+    category: "logarithm_properties"
