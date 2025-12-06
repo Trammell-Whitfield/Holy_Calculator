@@ -1,0 +1,490 @@
+{
+  "038703cc6060acb9": {
+    "api_used": "simple",
+    "cache_key": "038703cc6060acb9",
+    "normalized_query": "what is cos(0)?",
+    "query": "What is cos(0)?",
+    "result": "1",
+    "timestamp": "2025-12-01T17:28:30.339150"
+  },
+  "068d56f23492dcc9": {
+    "api_used": "simple",
+    "cache_key": "068d56f23492dcc9",
+    "normalized_query": "what is the perimeter of a regular 12-sided polygon inscribed in a circle of radius 5?",
+    "query": "What is the perimeter of a regular 12-sided polygon inscribed in a circle of radius 5?",
+    "result": "30 sqrt(2) (sqrt(3) - 1)",
+    "timestamp": "2025-12-01T17:47:45.938014"
+  },
+  "085268b04a603552": {
+    "api_used": "simple",
+    "cache_key": "085268b04a603552",
+    "normalized_query": "what is the exact value of cos(22.5\u00b0)?",
+    "query": "What is the exact value of cos(22.5\u00b0)?",
+    "result": "0.9239",
+    "timestamp": "2025-12-01T17:47:34.100703"
+  },
+  "0e8564da57a6b2e9": {
+    "api_used": "simple",
+    "cache_key": "0e8564da57a6b2e9",
+    "normalized_query": "what is log\u2082(64) + log\u2083(27) + log\u2085(25)?",
+    "query": "What is log\u2082(64) + log\u2083(27) + log\u2085(25)?",
+    "result": "11",
+    "timestamp": "2025-12-01T17:47:36.399692"
+  },
+  "0eebb0e606994aed": {
+    "api_used": "simple",
+    "cache_key": "0eebb0e606994aed",
+    "normalized_query": "what is planck's constant?",
+    "query": "What is Planck's constant?",
+    "result": "the constant of proportionality relating the energy of a photon to its frequency; approximately 6.626 x 10^-34 joule\u2010second",
+    "timestamp": "2025-12-01T17:29:58.789476"
+  },
+  "106a0467ce37af76": {
+    "api_used": "short",
+    "cache_key": "106a0467ce37af76",
+    "normalized_query": "solve x^2 - 4 = 0",
+    "query": "Solve x^2 - 4 = 0",
+    "result": "x = -2, x = 2",
+    "timestamp": "2025-12-01T17:22:50.168887"
+  },
+  "1511cad3430723ef": {
+    "api_used": "simple",
+    "cache_key": "1511cad3430723ef",
+    "normalized_query": "find the exact value of sin(15\u00b0) - cos(75\u00b0)",
+    "query": "Find the exact value of sin(15\u00b0) - cos(75\u00b0)",
+    "result": "0",
+    "timestamp": "2025-12-01T17:47:43.114596"
+  },
+  "2447353e96fa3ea3": {
+    "api_used": "simple",
+    "cache_key": "2447353e96fa3ea3",
+    "normalized_query": "what is the gravitational constant?",
+    "query": "What is the gravitational constant?",
+    "result": "(physics) the universal constant relating force to mass and distance in Newton's law of gravitation",
+    "timestamp": "2025-12-01T17:29:58.345024"
+  },
+  "271cceed11ad9340": {
+    "api_used": "simple",
+    "cache_key": "271cceed11ad9340",
+    "normalized_query": "what is the value of pi?",
+    "query": "What is the value of pi?",
+    "result": "3.14159",
+    "timestamp": "2025-12-01T17:28:28.457787"
+  },
+  "2a3907517c1fdc0a": {
+    "api_used": "simple",
+    "cache_key": "2a3907517c1fdc0a",
+    "normalized_query": "what is 1000 / 8?",
+    "query": "What is 1000 / 8?",
+    "result": "125",
+    "timestamp": "2025-12-01T17:28:23.186234"
+  },
+  "2f6d6fe840014cf7": {
+    "api_used": "simple",
+    "cache_key": "2f6d6fe840014cf7",
+    "normalized_query": "what is 20% of 50?",
+    "query": "What is 20% of 50?",
+    "result": "10",
+    "timestamp": "2025-12-01T17:28:32.795748"
+  },
+  "35ce56439ee5fac6": {
+    "api_used": "simple",
+    "cache_key": "35ce56439ee5fac6",
+    "normalized_query": "simplify tan(60\u00b0) + cot(30\u00b0) exactly",
+    "query": "Simplify tan(60\u00b0) + cot(30\u00b0) exactly",
+    "result": "3.4641",
+    "timestamp": "2025-12-01T17:47:40.864137"
+  },
+  "3ac7fd6f3bd4b6d5": {
+    "api_used": "simple",
+    "cache_key": "3ac7fd6f3bd4b6d5",
+    "normalized_query": "what is the area of a circle with radius 5?",
+    "query": "What is the area of a circle with radius 5?",
+    "result": "25 pi",
+    "timestamp": "2025-12-01T17:30:08.147707"
+  },
+  "3b6c4e6efd1eed0f": {
+    "api_used": "simple",
+    "cache_key": "3b6c4e6efd1eed0f",
+    "normalized_query": "differentiate sin(x)",
+    "query": "Differentiate sin(x)",
+    "result": "cos(x)",
+    "timestamp": "2025-12-01T17:28:26.550829"
+  },
+  "4401d75afc66c512": {
+    "api_used": "simple",
+    "cache_key": "4401d75afc66c512",
+    "normalized_query": "factor x^2 + 7x + 12",
+    "query": "Factor x^2 + 7x + 12",
+    "result": "(x + 3) (x + 4)",
+    "timestamp": "2025-12-01T17:29:52.981642"
+  },
+  "4cf2dec60cbe11b5": {
+    "api_used": "simple",
+    "cache_key": "4cf2dec60cbe11b5",
+    "normalized_query": "convert 1 light year to meters",
+    "query": "Convert 1 light year to meters",
+    "result": "9.461\u00d710^15 meters",
+    "timestamp": "2025-12-01T17:30:05.317569"
+  },
+  "4d9d4d0d45c82d6b": {
+    "api_used": "simple",
+    "cache_key": "4d9d4d0d45c82d6b",
+    "normalized_query": "simplify (\u221a5 + \u221a3)^2 - (\u221a5 - \u221a3)^2 exactly",
+    "query": "Simplify (\u221a5 + \u221a3)^2 - (\u221a5 - \u221a3)^2 exactly",
+    "result": "15.491933384829667540717061599129598443331686821166363306350295064453932",
+    "timestamp": "2025-12-01T17:47:30.339731"
+  },
+  "4dea5da68675237d": {
+    "api_used": "simple",
+    "cache_key": "4dea5da68675237d",
+    "normalized_query": "what is the median of [1, 3, 5, 7, 9]?",
+    "query": "What is the median of [1, 3, 5, 7, 9]?",
+    "result": "5",
+    "timestamp": "2025-12-01T17:30:04.635244"
+  },
+  "4e35ee12f777177b": {
+    "api_used": "simple",
+    "cache_key": "4e35ee12f777177b",
+    "normalized_query": "convert 10 pounds to kilograms",
+    "query": "Convert 10 pounds to kilograms",
+    "result": "4.536 kg  (kilograms)",
+    "timestamp": "2025-12-01T17:30:06.901042"
+  },
+  "4e6e8365f1d5e7ea": {
+    "api_used": "simple",
+    "cache_key": "4e6e8365f1d5e7ea",
+    "normalized_query": "what is 15% of 200?",
+    "query": "What is 15% of 200?",
+    "result": "30",
+    "timestamp": "2025-12-01T17:30:12.318060"
+  },
+  "55bdaf2e2d760557": {
+    "api_used": "simple",
+    "cache_key": "55bdaf2e2d760557",
+    "normalized_query": "convert 5 miles to kilometers",
+    "query": "Convert 5 miles to kilometers",
+    "result": "8.047 km  (kilometers)",
+    "timestamp": "2025-12-01T17:28:27.265829"
+  },
+  "5a47f13a199f5801": {
+    "api_used": "simple",
+    "cache_key": "5a47f13a199f5801",
+    "normalized_query": "what is avogadro's number?",
+    "query": "What is Avogadro's number?",
+    "result": "about 6.02 times 10 to the 23",
+    "timestamp": "2025-12-01T17:30:02.042256"
+  },
+  "61a3385003d9b9d3": {
+    "api_used": "simple",
+    "cache_key": "61a3385003d9b9d3",
+    "normalized_query": "what is 2+2?",
+    "query": "What is 2+2?",
+    "result": "4",
+    "timestamp": "2025-12-01T17:22:50.168647"
+  },
+  "69c6b09eaacea647": {
+    "api_used": "simple",
+    "cache_key": "69c6b09eaacea647",
+    "normalized_query": "solve 3x + 7 = 22",
+    "query": "Solve 3x + 7 = 22",
+    "result": "x equals 5",
+    "timestamp": "2025-12-01T17:28:24.575079"
+  },
+  "73a63e414d73ccd8": {
+    "api_used": "simple",
+    "cache_key": "73a63e414d73ccd8",
+    "normalized_query": "what is the speed of light?",
+    "query": "What is the speed of light?",
+    "result": "299792458 m/s",
+    "timestamp": "2025-12-01T17:22:50.168812"
+  },
+  "79c86c1fb3c7cd97": {
+    "api_used": "simple",
+    "cache_key": "79c86c1fb3c7cd97",
+    "normalized_query": "calculate 25 * 17",
+    "query": "Calculate 25 * 17",
+    "result": "425",
+    "timestamp": "2025-12-01T17:28:22.610439"
+  },
+  "7a57da5e50e9e61c": {
+    "api_used": "simple",
+    "cache_key": "7a57da5e50e9e61c",
+    "normalized_query": "differentiate ln(x)",
+    "query": "Differentiate ln(x)",
+    "result": "1/x",
+    "timestamp": "2025-12-01T17:29:56.650753"
+  },
+  "7febf0fbf6eedab5": {
+    "api_used": "simple",
+    "cache_key": "7febf0fbf6eedab5",
+    "normalized_query": "what is the mass of an electron?",
+    "query": "What is the mass of an electron?",
+    "result": "510.9989461 keV/c^2",
+    "timestamp": "2025-12-01T17:29:59.819089"
+  },
+  "81c769e21d02c882": {
+    "api_used": "simple",
+    "cache_key": "81c769e21d02c882",
+    "normalized_query": "convert 100 fahrenheit to celsius",
+    "query": "Convert 100 fahrenheit to celsius",
+    "result": "37.78 \u00b0C  (degrees Celsius)",
+    "timestamp": "2025-12-01T17:24:24.938073"
+  },
+  "8637287454fb86cc": {
+    "api_used": "simple",
+    "cache_key": "8637287454fb86cc",
+    "normalized_query": "what is the atomic number of carbon?",
+    "query": "What is the atomic number of carbon?",
+    "result": "6",
+    "timestamp": "2025-12-01T17:30:01.451669"
+  },
+  "8f6523d52bab97d0": {
+    "api_used": "simple",
+    "cache_key": "8f6523d52bab97d0",
+    "normalized_query": "solve x^2 - 9 = 0",
+    "query": "Solve x^2 - 9 = 0",
+    "result": "the 1st is x equals 3 and the 2nd is x equals negative 3",
+    "timestamp": "2025-12-01T17:28:25.096181"
+  },
+  "909e1a822daeafa6": {
+    "api_used": "simple",
+    "cache_key": "909e1a822daeafa6",
+    "normalized_query": "calculate 111111111 \u00d7 111111111",
+    "query": "Calculate 111111111 \u00d7 111111111",
+    "result": "12345678987654321",
+    "timestamp": "2025-12-01T17:47:26.157613"
+  },
+  "91da9300dbfb3437": {
+    "api_used": "simple",
+    "cache_key": "91da9300dbfb3437",
+    "normalized_query": "solve x^4 - 10x^2 + 9 = 0",
+    "query": "Solve x^4 - 10x^2 + 9 = 0",
+    "result": "the 1st is x equals 1, the 2nd is x equals 3, the 3rd is x equals negative 3, and the 4th is x equals negative 1",
+    "timestamp": "2025-12-01T17:47:28.546436"
+  },
+  "94a10a2722e9c6cc": {
+    "api_used": "simple",
+    "cache_key": "94a10a2722e9c6cc",
+    "normalized_query": "what is euler's number e?",
+    "query": "What is Euler's number e?",
+    "result": "E_n(x)",
+    "timestamp": "2025-12-01T17:28:29.334813"
+  },
+  "977d35d07d80e08c": {
+    "api_used": "simple",
+    "cache_key": "977d35d07d80e08c",
+    "normalized_query": "what is the mean of [10, 20, 30, 40, 50]?",
+    "query": "What is the mean of [10, 20, 30, 40, 50]?",
+    "result": "30",
+    "timestamp": "2025-12-01T17:30:03.987294"
+  },
+  "9c4f3ba9927356ae": {
+    "api_used": "simple",
+    "cache_key": "9c4f3ba9927356ae",
+    "normalized_query": "expand (x + 3)^2",
+    "query": "Expand (x + 3)^2",
+    "result": "x^2 + 6 x + 9",
+    "timestamp": "2025-12-01T17:29:53.507597"
+  },
+  "9f4b4e29dd2e295f": {
+    "api_used": "simple",
+    "cache_key": "9f4b4e29dd2e295f",
+    "normalized_query": "convert 1 hour to seconds",
+    "query": "Convert 1 hour to seconds",
+    "result": "3600 seconds",
+    "timestamp": "2025-12-01T17:28:27.745624"
+  },
+  "a2aff78c67c33397": {
+    "api_used": "simple",
+    "cache_key": "a2aff78c67c33397",
+    "normalized_query": "what is the integral of cos(x) from 0 to pi?",
+    "query": "What is the integral of cos(x) from 0 to pi?",
+    "result": "0",
+    "timestamp": "2025-12-01T17:29:57.867537"
+  },
+  "a82133709f425b27": {
+    "api_used": "simple",
+    "cache_key": "a82133709f425b27",
+    "normalized_query": "if i have 10 apples and give away 3, how many do i have left?",
+    "query": "If I have 10 apples and give away 3, how many do I have left?",
+    "result": "7 apples",
+    "timestamp": "2025-12-01T17:28:32.240309"
+  },
+  "acf512eefc2a8b80": {
+    "api_used": "simple",
+    "cache_key": "acf512eefc2a8b80",
+    "normalized_query": "what is the perimeter of a square with side 7?",
+    "query": "What is the perimeter of a square with side 7?",
+    "result": "28",
+    "timestamp": "2025-12-01T17:30:10.334349"
+  },
+  "addcf6c4d6b821ab": {
+    "api_used": "simple",
+    "cache_key": "addcf6c4d6b821ab",
+    "normalized_query": "what is 123 + 456?",
+    "query": "What is 123 + 456?",
+    "result": "579",
+    "timestamp": "2025-12-01T17:28:21.919014"
+  },
+  "b38095d3cb1908c2": {
+    "api_used": "simple",
+    "cache_key": "b38095d3cb1908c2",
+    "normalized_query": "what is the 20th term of the arithmetic sequence -7, -2, 3, 8, ...",
+    "query": "What is the 20th term of the arithmetic sequence -7, -2, 3, 8, ...",
+    "result": "88",
+    "timestamp": "2025-12-01T17:47:38.573242"
+  },
+  "b5f50af85681e9a4": {
+    "api_used": "simple",
+    "cache_key": "b5f50af85681e9a4",
+    "normalized_query": "convert 100 mph to meters per second",
+    "query": "Convert 100 mph to meters per second",
+    "result": "44.7 m/s  (meters per second)",
+    "timestamp": "2025-12-01T17:30:05.935520"
+  },
+  "b6c1b4849290996a": {
+    "api_used": "simple",
+    "cache_key": "b6c1b4849290996a",
+    "normalized_query": "convert 1 gallon to liters",
+    "query": "Convert 1 gallon to liters",
+    "result": "3.785 L  (liters)",
+    "timestamp": "2025-12-01T17:30:06.421826"
+  },
+  "bd001ee91fc9fa9d": {
+    "api_used": "simple",
+    "cache_key": "bd001ee91fc9fa9d",
+    "normalized_query": "what is 2^20 exactly?",
+    "query": "What is 2^20 exactly?",
+    "result": "1048576",
+    "timestamp": "2025-12-01T17:47:27.844061"
+  },
+  "be0e1ff25a76858a": {
+    "api_used": "simple",
+    "cache_key": "be0e1ff25a76858a",
+    "normalized_query": "what is the area of the triangle with sides 7, 8, 13?",
+    "query": "What is the area of the triangle with sides 7, 8, 13?",
+    "result": "14 sqrt(3)",
+    "timestamp": "2025-12-01T17:47:54.477955"
+  },
+  "c48ca7d57380edf6": {
+    "api_used": "simple",
+    "cache_key": "c48ca7d57380edf6",
+    "normalized_query": "what is the derivative of x^3?",
+    "query": "What is the derivative of x^3?",
+    "result": "3 x^2",
+    "timestamp": "2025-12-01T17:28:25.621769"
+  },
+  "c531a2a743b5ac58": {
+    "api_used": "simple",
+    "cache_key": "c531a2a743b5ac58",
+    "normalized_query": "solve x^3 - 8 = 0",
+    "query": "Solve x^3 - 8 = 0",
+    "result": "the 1st is x equals 2, the 2nd is x equals negative 1 - i the square root of 3, and the 3rd is x equals negative 1 + i the square root of 3",
+    "timestamp": "2025-12-01T17:29:52.151133"
+  },
+  "c7fd148194cd02fc": {
+    "api_used": "simple",
+    "cache_key": "c7fd148194cd02fc",
+    "normalized_query": "what is tan(45 degrees)?",
+    "query": "What is tan(45 degrees)?",
+    "result": "1",
+    "timestamp": "2025-12-01T17:28:30.862116"
+  },
+  "cae056508516872f": {
+    "api_used": "simple",
+    "cache_key": "cae056508516872f",
+    "normalized_query": "what is the molecular weight of water?",
+    "query": "What is the molecular weight of water?",
+    "result": "18.015",
+    "timestamp": "2025-12-01T17:30:00.670253"
+  },
+  "cfcb6c13f56462e3": {
+    "api_used": "simple",
+    "cache_key": "cfcb6c13f56462e3",
+    "normalized_query": "what is ln(e)?",
+    "query": "What is ln(e)?",
+    "result": "1",
+    "timestamp": "2025-12-01T17:30:14.829739"
+  },
+  "d09e5ddbcd4567ea": {
+    "api_used": "simple",
+    "cache_key": "d09e5ddbcd4567ea",
+    "normalized_query": "integrate x^2 dx",
+    "query": "Integrate x^2 dx",
+    "result": "x^3/3",
+    "timestamp": "2025-12-01T17:28:25.968005"
+  },
+  "d0f39ed0f4b92e3d": {
+    "api_used": "simple",
+    "cache_key": "d0f39ed0f4b92e3d",
+    "normalized_query": "what is log(100)?",
+    "query": "What is log(100)?",
+    "result": "4.60517",
+    "timestamp": "2025-12-01T17:30:14.403154"
+  },
+  "db0036653d6db586": {
+    "api_used": "simple",
+    "cache_key": "db0036653d6db586",
+    "normalized_query": "integrate sin(x) dx",
+    "query": "Integrate sin(x) dx",
+    "result": "-cos(x)",
+    "timestamp": "2025-12-01T17:29:55.649345"
+  },
+  "dcd1ea364a40c8c2": {
+    "api_used": "simple",
+    "cache_key": "dcd1ea364a40c8c2",
+    "normalized_query": "integrate 1/x dx",
+    "query": "Integrate 1/x dx",
+    "result": "log(x)",
+    "timestamp": "2025-12-01T17:29:57.061885"
+  },
+  "e20bfe6d453b0fe9": {
+    "api_used": "simple",
+    "cache_key": "e20bfe6d453b0fe9",
+    "normalized_query": "what is the speed of light in m/s?",
+    "query": "What is the speed of light in m/s?",
+    "result": "2.998\u00d710^8 m/s  (meters per second)",
+    "timestamp": "2025-12-01T17:24:24.206100"
+  },
+  "e56bbe78bd097fa7": {
+    "api_used": "simple",
+    "cache_key": "e56bbe78bd097fa7",
+    "normalized_query": "solve x^2 - 5x + 6 = 0",
+    "query": "Solve x^2 - 5x + 6 = 0",
+    "result": "the 1st is x equals 2 and the 2nd is x equals 3",
+    "timestamp": "2025-12-01T17:28:23.851265"
+  },
+  "ebf8824cb766f395": {
+    "api_used": "simple",
+    "cache_key": "ebf8824cb766f395",
+    "normalized_query": "find all solutions to sin(x) = cos(x) in [0, 2\u03c0)",
+    "query": "Find all solutions to sin(x) = cos(x) in [0, 2\u03c0)",
+    "result": "{x = \u03c0/4, x = (5 \u03c0)/4}",
+    "timestamp": "2025-12-01T17:47:49.806282"
+  },
+  "edcd8a629cccea32": {
+    "api_used": "simple",
+    "cache_key": "edcd8a629cccea32",
+    "normalized_query": "what is the derivative of e^x?",
+    "query": "What is the derivative of e^x?",
+    "result": "e^x",
+    "timestamp": "2025-12-01T17:29:56.260456"
+  },
+  "f2559f4b7eddc996": {
+    "api_used": "simple",
+    "cache_key": "f2559f4b7eddc996",
+    "normalized_query": "what is sin(0)?",
+    "query": "What is sin(0)?",
+    "result": "0",
+    "timestamp": "2025-12-01T17:28:29.812267"
+  },
+  "fba49e0a88e8af05": {
+    "api_used": "simple",
+    "cache_key": "fba49e0a88e8af05",
+    "normalized_query": "what is the volume of a sphere with radius 3?",
+    "query": "What is the volume of a sphere with radius 3?",
+    "result": "36 pi",
+    "timestamp": "2025-12-01T17:30:09.219483"
+  }
+}
