@@ -1,0 +1,133 @@
+# LLM Model Comparison Test Suite
+# Qwen2.5-Math-7B-Instruct vs DeepSeek-Math-7B-Instruct
+# Based on ICLR 2026 error taxonomy
+
+execution_errors:
+  - problem: "Calculate 847 × 293 and verify the result"
+    category: "basic_arithmetic"
+    difficulty: "easy"
+    expected_answer: "248,071"
+
+  - problem: "Solve: 15.75 + 8.33 - 12.89 + 6.01"
+    category: "decimal_arithmetic"
+    difficulty: "easy"
+    expected_answer: "17.20"
+
+  - problem: "What is 2^10 - 3^6 + 5^4?"
+    category: "exponentiation"
+    difficulty: "medium"
+    expected_answer: "1000"
+
+  - problem: "Divide 1,234,567 by 789 and give the quotient and remainder"
+    category: "division"
+    difficulty: "medium"
+    expected_answer: "Quotient: 1,564, Remainder: 571"
+
+  - problem: "Calculate: (17 × 23) - (45 ÷ 5) + (8²)"
+    category: "order_of_operations"
+    difficulty: "medium"
+    expected_answer: "456"
+
+method_errors:
+  - problem: "Solve the quadratic equation 3x² - 7x + 2 = 0 using the quadratic formula"
+    category: "algebra"
+    difficulty: "medium"
+    expected_answer: "x = 2 or x = 1/3"
+
+  - problem: "Find the derivative of f(x) = (3x² + 5)/(2x - 1) using the quotient rule"
+    category: "calculus"
+    difficulty: "hard"
+    expected_answer: "f'(x) = (6x² - 6x - 10)/(2x - 1)²"
+
+  - problem: "Calculate the area of a triangle with vertices at (0,0), (4,3), and (2,7)"
+    category: "geometry"
+    difficulty: "medium"
+    expected_answer: "11 square units"
+
+  - problem: "Find the integral of ∫(2x + 1)e^(x²+x) dx"
+    category: "calculus"
+    difficulty: "hard"
+    expected_answer: "e^(x²+x) + C"
+
+  - problem: "Solve the system using elimination: 2x + 3y = 8 and 4x - 5y = -23"
+    category: "linear_algebra"
+    difficulty: "medium"
+    expected_answer: "x = -1/2, y = 3"
+
+conceptual_understanding:
+  - problem: "If f(x) = sqrt(x-2), what is the domain of f?"
+    category: "function_domain"
+    difficulty: "easy"
+    expected_answer: "x ≥ 2 or [2, ∞)"
+
+  - problem: "Solve the compound inequality: -3 < 2x + 5 ≤ 11"
+    category: "inequalities"
+    difficulty: "medium"
+    expected_answer: "-4 < x ≤ 3 or (-4, 3]"
+
+  - problem: "Prove that sqrt(2) is irrational"
+    category: "number_theory"
+    difficulty: "hard"
+    expected_answer: "Use proof by contradiction assuming sqrt(2) = a/b in lowest terms"
+
+  - problem: "Is the function f(x) = |x| differentiable at x=0? Explain why or why not."
+    category: "calculus_concepts"
+    difficulty: "medium"
+    expected_answer: "No, the left and right derivatives are different (-1 and +1)"
+
+  - problem: "What is the limit as x approaches 0 of sin(x)/x?"
+    category: "limits"
+    difficulty: "medium"
+    expected_answer: "1"
+
+multi_step_reasoning:
+  - problem: "Sarah has 3 times as many apples as Bob. Bob has 5 fewer apples than Carol. Carol has 17 apples. If they share all apples equally among the three of them, how many does each person get?"
+    category: "word_problem"
+    difficulty: "medium"
+    expected_answer: "14 apples each"
+
+  - problem: "A train travels 120 km in 2 hours, then 180 km in 3 hours. What is the average speed for the entire trip?"
+    category: "word_problem"
+    difficulty: "easy"
+    expected_answer: "60 km/h"
+
+  - problem: "Calculate the final amount for $1000 invested at 5% annual interest for 3 years, compounded quarterly."
+    category: "finance"
+    difficulty: "hard"
+    expected_answer: "$1,160.75"
+
+  - problem: "A rectangular garden is 3 meters longer than it is wide. If the perimeter is 42 meters, find the dimensions and the area."
+    category: "word_problem"
+    difficulty: "medium"
+    expected_answer: "Width: 9m, Length: 12m, Area: 108m²"
+
+  - problem: "If 5 workers can build a wall in 12 days, how many days will it take 8 workers working at the same rate?"
+    category: "ratios"
+    difficulty: "medium"
+    expected_answer: "7.5 days"
+
+symbolic_manipulation:
+  - problem: "Simplify: (x² - 9)/(x² + 6x + 9) × (x + 3)/(x - 3)"
+    category: "rational_expressions"
+    difficulty: "medium"
+    expected_answer: "1/(x + 3)"
+
+  - problem: "Expand and simplify: (2x - 3)³"
+    category: "polynomial_expansion"
+    difficulty: "medium"
+    expected_answer: "8x³ - 36x² + 54x - 27"
+
+  - problem: "Factor completely: 6x³ - 11x² - 10x"
+    category: "factoring"
+    difficulty: "medium"
+    expected_answer: "x(2x - 5)(3x + 2)"
+
+  - problem: "Simplify: sqrt(98) + sqrt(50) - sqrt(32)"
+    category: "radical_simplification"
+    difficulty: "medium"
+    expected_answer: "8sqrt(2)"
+
+  - problem: "Rationalize the denominator: 1/(sqrt(5) - sqrt(3))"
+    category: "radical_expressions"
+    difficulty: "hard"
+    expected_answer: "(sqrt(5) + sqrt(3))/2"
